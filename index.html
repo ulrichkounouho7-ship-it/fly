@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="" class="Logo">Colrd</a>
+        <nav id="nav">
+            <ul>
+                <li><a href="">Accueil</a></li>
+                <li><a href="">Blog</a></li>
+                <li><a href="">House</a></li>
+                <li><a href="">Dear</a></li>
+                <li><a href="">Whog</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="" class="Search">
+            <i class="fa-classic fa-solid fa-magnifying-glass"></i>
+            Search
+        </a>
+        <span class="menu" onclick="toggler()" id="menu">
+            <i class="fa-classic fa-solid fa-bars"></i>.
+        </span>
+    </header>
+    <section class="section_1">
+        <div class="div_gauche">
+            <span>PRESSING</span>
+            <h1>
+                Find your Dream Honetime width Confidence
+            </h1>
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                Recusandae nulla ab veniam. Consequatur eaque, praesentium asperiores itaque est, iusto facere, 
+                voluptate natus ratione at voluptatibus unde labore obcaecati voluptatum voluptates.
+            </p>
+            <a href="">Contact Us</a>
+
+        </div>
+        <div class="div_droit">
+            <img src="images/WhatsApp Image 2026-03-03 at 10.23.01.jpeg" alt="maison">
+
+        </div>
+
+    </section>
+
+    <!-- SECTION 2 -->
+<section class="section2">
+    <div class="sec2_img">
+        <img src="images/H.jpg.jpg" alt="">
+    </div>
+
+    <div class="section2_text">
+        <span>FEATURE LISTING</span>
+        <h2>Fair transaction for your real driver</h2>
+        <p>
+            We offer trusted services with transparent processes and
+            high quality properties tailored to your needs.
+        </p>
+
+        <div class="icons">
+            <div><i class="fa-solid fa-circle-check"></i> Trusted Service</div>
+            <div><i class="fa-solid fa-circle-check"></i> Best Prices</div>
+            <div><i class="fa-solid fa-circle-check"></i> Secure Payment</div>
+        </div>
+
+        <a href="#">View Properties</a>
+    </div>
+</section>
+
+<!-- SECTION 3 CARDS -->
+<section class="section3">
+    <h2>Popular Listing</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="images/I.jpg.jpg" alt="">
+            <h3>City old house</h3>
+            <p>Modern classic design in peaceful area.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/J.jpg.jpg" alt="">
+            <h3>Deluxe villa</h3>
+            <p>Luxury villa with swimming pool and garden.</p>
+        </div>
+
+        <div class="card">
+            <img src="images/K.jpg.jpg" alt="">
+            <h3>Modern home</h3>
+            <p>Beautiful family house with smart design.</p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+function toggleMenu(){
+    const nav = document.getElementById("nav");
+    nav.classList.toggle("active");
+}
+</script>
+
+</body>
+</html>
